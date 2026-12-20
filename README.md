@@ -1,6 +1,5 @@
-
 -- ================================================================
--- [[ CONFIGURAÇÃO - d10 hub ]]
+-- [[ KONFIGURASI DARI DEVELOPER ]]
 -- ================================================================
 local SYSTEM_ID  = _G.SKD_ID or "SKX-AYZ5-9431"
 local PROJ_NAME  = _G.SKD_NAME or "d10 hub"
